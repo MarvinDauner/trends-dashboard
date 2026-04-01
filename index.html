@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Google Trends Dashboard</title>
+</head>
+
+<body>
+
+<h1>Google Trends Dashboard</h1>
+
+<script src="https://ssl.gstatic.com/trends_nrtr/4356_RC01/embed_loader.js"></script>
+
+<script>
+trends.embed.renderExploreWidget(
+"TIMESERIES",
+{
+"comparisonItem":[
+{"keyword":"sma inverter","geo":"DE","time":"today 12-m"},
+{"keyword":"solar inverter","geo":"DE","time":"today 12-m"}
+],
+"category":0,
+"property":""
+});
+</script>
+
+</body>
+</html>
